@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f8fa">
+<title>Fee Structure 2026–27</title>
+<style>
+:root{--bg:#f7f8fa;--surface:#fff;--ink:#17191d;--muted:#69717d;--line:#e8ebef;--accent:#168a45;--accent-soft:#eaf7ef;--green:#168a45;--shadow:0 8px 28px rgba(20,30,50,.045);--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{padding:42px 0 26px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(30px,5vw,46px);letter-spacing:-.045em;line-height:1.08;margin:10px 0 9px;font-weight:750}
+.sub{color:var(--muted);margin:0;max-width:620px}
+.topline{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.year{border:1px solid var(--line);background:#fff;padding:8px 13px;border-radius:999px;font-size:12px;font-weight:700;color:#4b5563;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0 28px}
+.stat,.panel,.course{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.stat{padding:18px 20px}.stat strong{display:block;font-size:23px;letter-spacing:-.03em}.stat span{font-size:12px;color:var(--muted)}
+main{padding-bottom:70px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:34px 0 15px}
+h2{font-size:21px;letter-spacing:-.025em;margin:0}.section-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 18px}
+.search{flex:1;min-width:210px;position:relative}.search input{width:100%;height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 14px 0 42px;font:inherit;outline:none}.search:before{content:"⌕";position:absolute;left:15px;top:8px;font-size:23px;color:#8b93a0}
+select,.filter{height:46px;border:1px solid var(--line);border-radius:12px;background:#fff;padding:0 14px;font:inherit;color:#343a43}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.course{padding:18px;min-width:0}.course-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px}
+.course h3{font-size:16px;line-height:1.3;margin:0 0 3px}.course small{color:var(--muted);font-size:12px}
+.tag{font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:5px 8px;border-radius:7px;white-space:nowrap}
+.fees{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.fee{background:#f7f8fa;border:1px solid #f0f1f4;border-radius:10px;padding:9px 8px;min-width:0}
+.fee span{display:block;color:var(--muted);font-size:10px;margin-bottom:3px}.fee b{font-size:12px;white-space:nowrap;letter-spacing:-.02em}.fee.na{opacity:.35}
+.notes{border-top:1px solid var(--line);margin-top:13px;padding-top:11px;color:#606976;font-size:12px}.notes div{display:flex;gap:7px;margin:4px 0}.notes i{font-style:normal;color:var(--accent)}
+.panel{padding:20px;margin-top:14px}.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:540px}th,td{text-align:left;padding:13px 12px;border-bottom:1px solid var(--line);font-size:13px}th{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;background:#fafbfc}td:not(:first-child),th:not(:first-child){text-align:right}tr:last-child td{border-bottom:0}
+.callout{padding:14px 16px;background:#f0f8f2;border:1px solid #dcefe1;border-radius:12px;color:#4b5563;font-size:13px;margin-top:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.details{display:grid;gap:10px}.detail{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.detail:last-child{border:0}.detail span{color:var(--muted)}.detail b{text-align:right;font-weight:650}
+details{border-bottom:1px solid var(--line);padding:13px 0}details:last-child{border:0}summary{font-weight:650;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}summary:after{content:"+";color:var(--muted);font-size:18px;line-height:1}details[open] summary:after{content:"−"}details p,details ul{font-size:13px;color:#626b77;margin:10px 0 0;padding-left:18px}details p{padding:0}
+.note-list{margin:0;padding-left:18px;color:#606976;font-size:13px}.note-list li{margin:8px 0}
+footer{padding:25px 0 36px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+.empty{grid-column:1/-1;text-align:center;padding:34px;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:14px}
+@media(max-width:700px){.wrap{width:min(100% - 28px,600px)}header{padding:30px 0 20px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:18px}.stat span{font-size:10px}.grid,.two{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.course{padding:15px}.fees{gap:5px}.fee{padding:8px 5px}.fee b{font-size:11px}.fee span{font-size:9px}.topline{align-items:flex-start}.year{font-size:10px;padding:7px 9px}}
+@media(max-width:380px){.fees{grid-template-columns:repeat(2,minmax(0,1fr))}.fee b{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="topline"><div class="eyebrow">Academic fee information</div><div class="year">ACADEMIC YEAR · 2026–27</div></div>
+  <h1>Fee Structure</h1>
+  <p class="sub">Course-wise annual tuition, accommodation charges and additional payment information.</p>
+  <div class="stats">
+    <div class="stat"><strong>14</strong><span>Courses listed</span></div>
+    <div class="stat"><strong>3–4 years</strong><span>Course duration</span></div>
+    <div class="stat"><strong>₹27,700</strong><span>Annual hostel fee</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="section-head"><div><h2>Course-wise tuition fees</h2><p>Annual tuition fee per student. Amounts shown in INR.</p></div></div>
+  <div class="controls">
+    <div class="search"><input id="search" type="search" placeholder="Search courses…" aria-label="Search courses"></div>
+    <select id="duration" aria-label="Filter by duration"><option value="all">All durations</option><option value="3">3 years</option><option value="4">4 years</option></select>
+  </div>
+  <div class="grid" id="courses"></div>
+
+  <div class="section-head"><div><h2>Hostel &amp; mess fees</h2><p>Separate annual charges for 2026–27.</p></div></div>
+  <section class="panel table-wrap">
+    <table><thead><tr><th>Fee type</th><th>First year</th><th>Second year</th><th>Third year</th><th>Fourth year</th></tr></thead>
+    <tbody>
+      <tr><td>Hostel fee</td><td>₹27,700</td><td>₹27,700</td><td>₹27,700</td><td>₹27,700</td></tr>
+      <tr><td>Mess fee</td><td>₹52,300</td><td>₹54,900</td><td>₹57,650</td><td>₹60,500</td></tr>
+    </tbody></table>
+    <div class="callout">B.Sc Nursing fee table states that fees include hostel, mess, food and accommodation. For other courses, hostel and mess are separate charges unless otherwise specified.</div>
+  </section>
+
+  <div class="section-head"><div><h2>Additional fees &amp; conditions</h2><p>Read these alongside the course tuition figures.</p></div></div>
+  <section class="panel">
+    <details open><summary>University fees</summary>
+      <ul><li><b>B.Pharm:</b> ₹24,000, applicable only in the first year, payable in addition to tuition fees.</li><li><b>Physiotherapy &amp; Allied Health Sciences:</b> ₹18,000, applicable only in the first year, payable in addition to tuition fees.</li><li>Several individual course tables also state that university fee is extra only in the first year.</li></ul>
+    </details>
+    <details><summary>Non-hostel charges</summary>
+      <p>Non-hostel students are charged an additional ₹10,000 per year along with tuition fees. The declaration states this does not apply to B.Pharm students. Individual course notes should also be checked.</p>
+    </details>
+    <details><summary>Admission and seat confirmation</summary>
+      <p>An advance payment of ₹26,000, along with submission of original 10th and PUC mark cards, is mandatory to confirm admission. The seat is considered blocked only after completion of this process. Admission fee is extra where specified in the course table.</p>
+    </details>
+    <details><summary>Eligibility-related additional fees</summary>
+      <ul><li>Candidates scoring below 60% in Physics, Chemistry and Biology are required to remit an additional ₹50,000 in the first academic year.</li><li>NRI students are required to pay an additional ₹60,000 for the above-mentioned course.</li></ul>
+    </details>
+    <details><summary>Other institutional charges</summary>
+      <ul><li><b>Graduation charge:</b> ₹5,000 in the final academic year, in addition to regular tuition fees.</li><li><b>Uniforms and academic materials:</b> Charges towards uniforms and prescribed books are collected during the first academic year.</li><li><b>Transport:</b> Institutional van facility for day scholars is optional and subject to additional payment.</li></ul>
+    </details>
+    <details><summary>Payment and refund policy</summary>
+      <ul><li>All fees paid to the institution are strictly non-refundable under any circumstances.</li><li>The entire first-year tuition fee, including applicable hostel and food charges, must be paid in full before counselling and commencement of classes.</li></ul>
+    </details>
+    <details><summary>Hostel and mess regulations</summary>
+      <p>Hostel and mess facilities are subject to separate charges as per institutional norms, except where otherwise specified.</p>
+    </details>
+  </section>
+
+  <div class="section-head"><div><h2>Booking account details</h2><p>Bank information as printed in the supplied fee document.</p></div></div>
+  <div class="two">
+    <section class="panel">
+      <h3 style="font-size:15px;margin:0 0 10px">Allied Health Sciences</h3>
+      <div class="details"><div class="detail"><span>Account number</span><b>9432000100011401</b></div><div class="detail"><span>IFSC</span><b>KARB0000943</b></div><div class="detail"><span>Bank</span><b>Karnataka Bank</b></div><div class="detail"><span>Branch</span><b>Belma</b></div></div>
+    </section>
+    <section class="panel">
+      <h3 style="font-size:15px;margin:0 0 10px">Nursing</h3>
+      <div class="details"><div class="detail"><span>Account number</span><b>9432000100003301</b></div><div class="detail"><span>IFSC</span><b>KARB0000943</b></div><div class="detail"><span>Bank</span><b>Karnataka Bank</b></div><div class="detail"><span>Branch</span><b>Belma</b></div></div>
+    </section>
+    <section class="panel">
+      <h3 style="font-size:15px;margin:0 0 10px">Pharmacy</h3>
+      <div class="details"><div class="detail"><span>Account number</span><b>0943202400000501</b></div><div class="detail"><span>IFSC</span><b>KARB0000943</b></div><div class="detail"><span>Bank</span><b>Karnataka Bank</b></div><div class="detail"><span>Branch</span><b>Belma</b></div></div>
+    </section>
+    <section class="panel">
+      <h3 style="font-size:15px;margin:0 0 10px">Physiotherapy</h3>
+      <div class="details"><div class="detail"><span>Account number</span><b>9432000100003401</b></div><div class="detail"><span>IFSC</span><b>KARB0000943</b></div><div class="detail"><span>Bank</span><b>Karnataka Bank</b></div><div class="detail"><span>Branch</span><b>Belma</b></div></div>
+    </section>
+    <section class="panel">
+      <h3 style="font-size:15px;margin:0 0 10px">Ayurveda</h3>
+      <div class="details"><div class="detail"><span>Account number</span><b>9432000100015101</b></div><div class="detail"><span>IFSC</span><b>KARB0000943</b></div><div class="detail"><span>Bank</span><b>Karnataka Bank</b></div><div class="detail"><span>Branch</span><b>Belma</b></div></div>
+    </section>
+  </div>
+  <div class="callout"><b>Important:</b> This page transcribes information from the supplied 2026–27 fee PDF. Confirm the latest payable amount, account details and applicable charges with the institution before making a payment. QR codes from the PDF have not been reproduced.</div>
+</main>
+<footer><div class="wrap">Fee information · Academic year 2026–27 <span style="margin:0 7px;color:#b2b8c1">·</span> Built by <a href="https://www.instagram.com/cloudads.in/" target="_blank" rel="noopener noreferrer" style="color:var(--accent);font-weight:700;text-decoration:none">cloudads.in</a></div></footer>
+<script>
+const data=[
+{name:"B.Sc Nursing",years:[345000,250000,250000,250000],notes:["Fees include hostel & mess","Admission fee extra","Including food and accommodation"]},
+{name:"B.Pharm",years:[165000,170000,165000,165000],notes:["University fee extra only in 1st year"]},
+{name:"Bachelor of Physiotherapy (BPT)",years:[175000,145000,145000,145000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"B.Sc Optometry",years:[110000,105000,105000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year"]},
+{name:"Medical Laboratory Technology (MLT)",years:[130000,105000,100000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Emergency Medicine & Trauma Care (EMT)",years:[150000,115000,110000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year"]},
+{name:"Anaesthesia & Operation (AT & OT)",years:[200000,185000,185000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Cardiac Care Technology (CCT)",years:[250000,250000,250000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Medical Imaging Technology (MIT)",years:[240000,195000,190000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Neuroscience Technology (NST)",years:[150000,150000,100000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Respiratory Care Technology (RCT)",years:[168000,157000,155000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]},
+{name:"Renal Dialysis Technology (RDT)",years:[140000,140000,135000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year"]},
+{name:"Bachelor of Hospital Administration (BHA)",years:[90000,90000,90000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year"]},
+{name:"Bachelor of Occupational Therapy (BOT)",years:[175000,160000,160000,150000],notes:["Non-hostel students: extra ₹10,000 per year","University fee extra only in 1st year","Admission fee extra"]}
+];
+const money=n=>"₹"+n.toLocaleString("en-IN");
+const el=document.getElementById("courses"),search=document.getElementById("search"),duration=document.getElementById("duration");
+function render(){
+ const q=search.value.trim().toLowerCase(),d=duration.value;
+ const filtered=data.filter(c=>c.name.toLowerCase().includes(q)&&(d==="all"||c.years.length===Number(d)));
+ el.innerHTML=filtered.length?filtered.map(c=>`<article class="course"><div class="course-top"><div><h3>${c.name}</h3><small>${c.years.length} academic years</small></div><span class="tag">TUITION</span></div><div class="fees">${c.years.map((v,i)=>`<div class="fee"><span>Year ${i+1}</span><b>${money(v)}</b></div>`).join("")}${Array.from({length:4-c.years.length},()=>'<div class="fee na"><span>Year —</span><b>—</b></div>').join("")}</div><div class="notes">${c.notes.map(n=>`<div><i>•</i><span>${n}</span></div>`).join("")}</div></article>`).join(""):'<div class="empty">No courses match your search.</div>';
+}
+search.addEventListener("input",render);duration.addEventListener("change",render);render();
+</script>
+</body>
+</html>
